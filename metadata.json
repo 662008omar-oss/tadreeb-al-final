@@ -1,0 +1,6 @@
+{
+  "name": "TM112 — بايثون",
+  "description": "تطبيق مراجعة تفاعلي لمقرر TM112 (Lecture 3: Introduction to Python) يضم بنك الـ 200 سؤال (MCQ + T/F)، و20 مسألة عملية، و49 مثال مخرجات، وملخص الفخاخ والقواعد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
